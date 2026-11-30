@@ -1,0 +1,363 @@
+====================================================================================================
+LAPORAN RESMI HASIL PEMERIKSAAN AUDIT INDEPENDEN ATAS SIKLUS PENGADAAN & UTANG USAHA
+PT SENTOSA PERKAKAS MANDIRI (TAHUN BUKU BERAKHIR 31 DESEMBER 2023)
+====================================================================================================
+Nomor Indeks KKP   : KKP-AP-18 (Lead Schedule & Sub-schedules A-1 s.d. B-5)
+Acuan Regulasi     : Standar Audit IAPI (SA 240, SA 330, SA 500, SA 505, SA 700, SA 705)
+                     Standar Akuntansi Keuangan (PSAK 1, PSAK 14, PSAK 16, PSAK 46, PSAK 72)
+                     Auditing and Assurance Services (Arens, Elder, Beasley, Ed. 18 Bab 18)
+Klasifikasi        : Dokumen Kerja Pemeriksaan Akuntan Publik / Konfidensial
+Penyusun Dokumen   : Tim Pemeriksa Audit Siklus Pengadaan & Utang Usaha (15 Januari 2024)
+Review & Approval  : Engagement Partner, KAP External General Auditor (20 Januari 2024)
+====================================================================================================
+
+DAFTAR BAGIAN LAPORAN:
+  BAGIAN 1 : KERANGKA PERIKATAN, KARAKTERISTIK OPERASIONAL, DAN METODOLOGI TIGA FASE
+  BAGIAN 2 : PEMETAAN DELAPAN OBJEKTIF AUDIT SALDO UTANG USAHA TERHADAP ASERSI MANAJEMEN
+  BAGIAN 3 : REKONSILIASI KOMPARATIF LAPORAN POSISI KEUANGAN DAN LABA RUGI KOMPREHENSIF
+  BAGIAN 4 : KERTAS KERJA MASTER SUBLEDGER UTANG USAHA & HASIL KONFIRMASI PEMASOK (SCH B-1)
+  BAGIAN 5 : PENGUJIAN PENCARIAN LIABILITAS BELUM DICATAT (SEARCH FOR UNRECORDED LIABILITIES)
+  BAGIAN 6 : VERIFIKASI PENGELUARAN KAS, UJI 3-WAY MATCH, DAN INVESTIGASI FRAUD (SA 240)
+  BAGIAN 7 : REKAPITULASI LENGKAP USULAN JURNAL PENYESUAIAN AUDIT (PAJE-01 S.D. 08 & TAX-AJE)
+  BAGIAN 8 : EVALUASI MATERIALITAS AGREGAT DAN TOLERANSI SALAH SAJI (LEAD SCHEDULE A-3)
+  BAGIAN 9 : KOMUNIKASI DEFISIENSI PENGENDALIAN INTERNAL (MANAGEMENT LETTER SA 265)
+  BAGIAN 10: PERUMUSAN DRAF OPINI AUDITOR INDEPENDEN & KESIMPULAN AKHIR (SA 700 / SA 705)
+====================================================================================================
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 1: Kerangka Perikatan, Karakteristik Operasional, dan Metodologi Tiga Fase
+----------------------------------------------------------------------------------------------------
+
+Pemeriksaan independen atas laporan keuangan PT Sentosa Perkakas Mandiri untuk tahun buku yang berakhir pada tanggal 31 Desember 2023 memusatkan perhatian pada audit siklus perolehan barang/jasa dan pembayaran (The Acquisition and Payment Cycle). Siklus transaksi ini memiliki pengaruh yang sangat luas terhadap laporan posisi keuangan dan laporan laba rugi komprehensif, khususnya dalam penentuan kewajaran saldo Utang Usaha Dagang (GL 2110) serta akun-akun terkait yang mencakup Persediaan Bahan Baku (GL 1130), Persediaan Barang Dalam Perjalanan (GL 1135), Kas dan Bank (GL 1110), Aset Tetap Mesin dan Peralatan (GL 1210), Beban Pokok Penjualan (GL 5100), Beban Operasional Usaha (GL 6115, 6125, 6130), dan Beban Pajak Penghasilan Badan (GL 7100).
+
+Pelaksanaan perikatan audit berpedoman pada metodologi terintegrasi tiga fase sebagaimana diuraikan dalam literatur auditing standar (Arens, Elder, Beasley, Edisi ke-18, Bab 18) serta Standar Audit yang ditetapkan oleh Institut Akuntan Publik Indonesia (IAPI), yang mencakup SA 240 (Tanggung Jawab Auditor Terkait Kecurangan dalam Suatu Audit atas Laporan Keuangan), SA 330 (Respons Auditor Terhadap Risiko yang Dinilai), SA 500 (Bukti Audit), SA 505 (Konfirmasi Eksternal), SA 700 (Perumusan Suatu Opini dan Pelaporan atas Laporan Keuangan), dan SA 705 (Modifikasi Terhadap Opini dalam Laporan Auditor Independen).
+
+Tabel berikut mengikhtisarkan keputusan metodologis dan alokasi risiko audit pada setiap fase pemeriksaan siklus pengadaan PT Sentosa Perkakas Mandiri:
+
+| Fase Audit | Fokus Metodologis dan Prosedural | Penilaian Risiko dan Tindakan Audit pada PT SPM |
+| :--- | :--- | :--- |
+| Fase I: Perencanaan dan Penilaian Risiko | Memperoleh pemahaman mendalam atas entitas, menetapkan tingkat materialitas awal, dan mengidentifikasi area risiko inheren. | Risiko Bawaan (Inherent Risk) dinilai Tinggi karena transaksi pengadaan material manufaktur melibatkan volume tinggi, penerapan batas kepemilikan pengiriman (Incoterms), serta adanya kecenderungan manajemen untuk menekan beban guna memperindah profitabilitas. Planning Materiality (PM) ditetapkan sebesar Rp15.000.000, yang dihitung dari 5% laba sebelum pajak unaudited (Rp300.000.000). |
+| Fase II: Pengujian Pengendalian & Transaksi (TOC & STOT) | Menguji efektivitas desain dan implementasi pengendalian internal atas siklus pembelian dan pengeluaran kas. | Pengujian pengendalian membuktikan adanya defisiensi signifikan: tidak adanya pembatalan fisik dokumen faktur yang telah dibayar, ketiadaan verifikasi independen atas nomor urut laporan penerimaan barang, serta belum diterapkannya daftar rekanan resmi (Approved Vendor List). Risiko Pengendalian (Control Risk) ditetapkan Tinggi. |
+| Fase III: Prosedur Analitis Substantif & Pengujian Rinci Saldo (SAP & TDB) | Melaksanakan pengujian substantif ekstensif terhadap saldo akhir dan akun beban terkait guna mendeteksi salah saji moneter. | Mengacu pada model risiko audit (PDR = AAR / [IR x CR]), Planned Detection Risk ditekan ke level Rendah. Auditor melaksanakan pengujian rincian saldo 100% atas subledger utang usaha, konfirmasi eksternal pemasok, prosedur pencarian kewajiban belum dicatat (Search for Unrecorded Liabilities), uji pisah batas (cutoff), dan verifikasi fisik kas di brankas. |
+
+Perbedaan mendasar antara audit piutang usaha dan audit utang usaha terletak pada arah pengujian risiko salah saji material (direction of testing). Pada pengujian piutang usaha dan penjualan, perhatian auditor tertuju pada risiko lebih saji (overstatement) aset dan pendapatan melalui pencatatan fiktif atau pengakuan penjualan prematur. Sebaliknya, pada audit utang usaha dan pengadaan, perhatian auditor bergeser secara tajam ke arah risiko kurang saji (understatement) dan omisi liabilitas. Manajemen entitas yang menghadapi tekanan target laba memiliki dorongan inheren untuk menunda pencatatan faktur pembelian atau mengabaikan kewajiban akrual akhir tahun, sehingga kewajiban lancar disajikan lebih rendah dan posisi modal kerja tampak lebih kuat.
+
+Pemeriksaan ini juga mengonfirmasi integritas komputasi model kertas kerja melalui pengujian rekonsiliasi silang lima titik (cross-sheet audit checks), yang seluruhnya menunjukkan status terpenuhi tanpa selisih:
+
+| Uji Rekonsiliasi Silang Antar-Kertas Kerja | Nilai Komparasi 1 (Rp) | Nilai Komparasi 2 (Rp) | Selisih (Rp) | Kesimpulan Integritas Data |
+| :--- | :---: | :---: | :---: | :---: |
+| Neraca Unaudited: Utang Usaha vs Total Subledger AP | 340.000.000 | 340.000.000 | 0 | Terverifikasi Cocok Sempurna |
+| Neraca Audited: Utang Usaha vs Total Audited AP Subledger | 370.000.000 | 370.000.000 | 0 | Terverifikasi Cocok Sempurna |
+| Skedul PAJE: Dampak Utang Usaha vs Rekap Mutasi Subledger AP | 30.000.000 | 30.000.000 | 0 | Terverifikasi Cocok Sempurna |
+| Neraca Unaudited: Total Aset vs Total Liabilitas & Ekuitas | 2.200.000.000 | 2.200.000.000 | 0 | Seimbang Sempurna (Rp0) |
+| Neraca Audited: Total Aset vs Total Liabilitas & Ekuitas | 2.304.000.000 | 2.304.000.000 | 0 | Seimbang Sempurna (Rp0) |
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 2: Pemetaan Delapan Objektif Audit Saldo Utang Usaha terhadap Asersi Manajemen
+----------------------------------------------------------------------------------------------------
+
+Pengujian rincian saldo utang usaha PT Sentosa Perkakas Mandiri dirancang secara sistematis untuk memenuhi delapan tujuan audit terkait saldo (balance-related audit objectives) sebagaimana disyaratkan dalam Kertas Kerja Pemeriksaan KKP-AP-18 dan literatur auditing Arens dkk.:
+
+| No. | Objektif Saldo Utang Usaha | Asersi Manajemen | Tingkat Bukti Direncanakan | Prosedur Pengujian Substantif Kunci (TDB) |
+| :---: | :--- | :--- | :---: | :--- |
+| 1 | Detail Tie-In | Akurasi & Keterikatan Rinci | Sedang | Melakukan footing dan cross-footing daftar buku pembantu utang usaha, mencocokkan total subledger ke buku besar umum (GL 2110) dan kertas kerja neraca saldo (working trial balance). |
+| 2 | Existence | Keberadaan | Sedang | Mengirimkan surat konfirmasi saldo kepada vendor dan melakukan vouching saldo tercatat ke paket voucher pengadaan beserta dokumen pendukung asli. |
+| 3 | Completeness | Kelengkapan | Sangat Tinggi | Melaksanakan pengujian pencarian kewajiban belum dicatat (Search for Unrecorded Liabilities), menelaah pengeluaran kas Januari 2024, menguji nomor laporan penerimaan barang akhir tahun, serta mengirimkan konfirmasi saldo nol (zero-balance confirmation). |
+| 4 | Accuracy | Keakuratan | Tinggi | Memeriksa faktur vendor asli, memverifikasi kebenaran perkalian matematis harga satuan dengan kuantitas barang, dan meneliti kesesuaian syarat diskon pembayaran. |
+| 5 | Classification | Klasifikasi | Tinggi | Meneliti akun beban versus pengeluaran modal (kapitalisasi aset tetap), serta memisahkan utang dagang reguler dari utang pihak berelasi dan liabilitas jangka panjang. |
+| 6 | Cutoff | Pisah Batas | Sangat Tinggi | Memeriksa dokumen penerimaan barang 5 hari sebelum dan sesudah 31 Desember 2023, serta memverifikasi pengalihan hak milik berdasarkan syarat penyerahan barang (FOB Shipping Point vs FOB Destination). |
+| 7 | Obligations | Kewajiban Hukum | Sedang | Memeriksa konfirmasi vendor dan kontrak pengadaan untuk memastikan bahwa seluruh saldo utang merepresentasikan kewajiban legal sah yang mengikat entitas. |
+| 8 | Presentation | Penyajian & Pengungkapan | Sedang | Menelaah Catatan atas Laporan Keuangan (CALK) untuk memastikan pengelompokan liabilitas lancar yang tepat, jadwal jatuh tempo, komitmen pembelian masa depan, dan jaminan aset. |
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 3: Rekonsiliasi Komparatif Laporan Posisi Keuangan dan Laba Rugi Komprehensif
+----------------------------------------------------------------------------------------------------
+
+Rangkaian pengujian substantif yang dilakukan tim audit menghasilkan delapan usulan jurnal penyesuaian audit pokok (PAJE-01 hingga PAJE-08) dan satu penyesuaian beban pajak kini (Tax-AJE). Penyesuaian-penyesuaian ini mengubah struktur angka laporan keuangan secara material, memperbaiki distorsi beban, dan menyajikan kembali posisi aset serta liabilitas riil entitas.
+
+
+[ A. Laporan Laba Rugi Komprehensif (Tahun Buku Berakhir 31 Desember 2023) ]
+
+Penerapan penyesuaian audit menghasilkan peningkatan laba sebelum pajak yang sangat signifikan (+Rp74.000.000 atau naik 24,67%). Peningkatan laba ini didorong oleh pembatalan pencatatan faktur ganda Rp20.000.000, reklasifikasi rekondisi mesin ke aset tetap Rp40.000.000, serta eliminasi beban pengadaan fiktif Rp30.000.000, yang melampaui dampak pengakuan beban faktur terselip Rp16.000.000.
+
+| Pos Laporan Laba Rugi | Ref. Akun | Saldo Unaudited (Rp) | Dampak PAJE (Rp) | Saldo Audited (Rp) | Analisis Variansi Audit |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| Penjualan Neto | 4100 | 3.485.000.000 | 0 | 3.485.000.000 | Pendapatan penjualan terverifikasi wajar tanpa koreksi. |
+| Beban Pokok Penjualan | 5100 | (2.305.000.000) | (16.000.000) | (2.321.000.000) | Bertambah Rp16jt dari akrual tagihan faktur INV-3310 yang terselip di bengkel (PAJE-08). |
+| Laba Bruto | - | 1.180.000.000 | (16.000.000) | 1.164.000.000 | Turun 1,36% akibat koreksi pengakuan beban persediaan terpakai. |
+| Beban Usaha Operasional | 6110-30 | (880.000.000) | +90.000.000 | (790.000.000) | Berkurang Rp90jt neto dari eliminasi faktur ganda Rp20jt (PAJE-04), kapitalisasi mesin Rp40jt (PAJE-05), dan eliminasi fraud fiktif Rp30jt (PAJE-06). |
+| Laba Sebelum Pajak (EBT) | - | 300.000.000 | +74.000.000 | 374.000.000 | Naik 24,67% (+Rp74.000.000). Koreksi ini melampaui ambang batas Planning Materiality (Rp15jt) sebesar 4,93 kali. |
+| Beban Pajak Penghasilan | 7100 | (66.000.000) | (16.280.000) | (82.280.000) | Penyesuaian beban pajak kini sebesar 22% dari koreksi kenaikan laba sebelum pajak (Tax-AJE). |
+| Laba Bersih Tahun Berjalan | - | 234.000.000 | +57.720.000 | 291.720.000 | Naik 24,67% merefleksikan profitabilitas riil entitas setelah perbaikan distorsi beban. |
+
+
+[ B. Laporan Posisi Keuangan / Neraca (Per 31 Desember 2023) ]
+
+Penyesuaian audit menghasilkan kenaikan total aset sebesar Rp104.000.000, yang diimbangi secara seimbang oleh kenaikan liabilitas sebesar Rp46.280.000 dan peningkatan ekuitas pemilik melalui laba bersih berjalan sebesar Rp57.720.000.
+
+| Pos Laporan Posisi Keuangan | Ref. Akun | Saldo Unaudited (Rp) | Dampak PAJE (Rp) | Saldo Audited (Rp) | Analisis Penyesuaian Audit |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| Kas dan Bank | 1110 | 260.000.000 | +22.000.000 | 282.000.000 | Pembalikan pengeluaran kas atas cek CHK-8812 yang ditahan di brankas kasir per 31/12/2023 (PAJE-07). |
+| Piutang Usaha Neto | 1120 | 464.000.000 | 0 | 464.000.000 | Saldo piutang usaha terkonfirmasi wajar tanpa modifikasi. |
+| Persediaan Bahan Baku | 1130 | 580.000.000 | +17.000.000 | 597.000.000 | Naik neto Rp17jt: penambahan barang fisik RR-7102 (+Rp35jt) dikurangi pembatalan cutoff prematur (-Rp18jt). |
+| Persediaan Dalam Perjalanan | 1135 | 0 | +25.000.000 | 25.000.000 | Pengakuan hak milik barang dalam perjalanan FOB Shipping Point CV Sinar Logam (PAJE-02). |
+| Aset Lancar Lainnya | 1140 | 76.000.000 | 0 | 76.000.000 | Biaya dibayar dimuka teruji wajar. |
+| Total Aset Lancar | - | 1.380.000.000 | +64.000.000 | 1.444.000.000 | Likuiditas aset lancar meningkat Rp64.000.000. |
+| Aset Tetap Mesin & Alat Neto | 1210 | 820.000.000 | +40.000.000 | 860.000.000 | Kapitalisasi biaya rekondisi besar mesin bubut sesuai PSAK 16 (PAJE-05). |
+| TOTAL ASET | - | 2.200.000.000 | +104.000.000 | 2.304.000.000 | Kenaikan total aset sebesar 4,73%. |
+| Utang Usaha Dagang | 2110 | 340.000.000 | +30.000.000 | 370.000.000 | Koreksi neto liabilitas utang dagang naik Rp30.000.000 (+8,82%). |
+| Beban Akrual & Utang Pajak | 2120-30 | 280.000.000 | +16.280.000 | 296.280.000 | Tambahan liabilitas utang PPh Badan Pasal 29 atas kenaikan EBT (Tax-AJE). |
+| Total Liabilitas Lancar | - | 620.000.000 | +46.280.000 | 666.280.000 | Kewajiban jangka pendek meningkat Rp46.280.000. |
+| Liabilitas Jangka Panjang | 2210 | 450.000.000 | 0 | 450.000.000 | Saldo utang bank jangka panjang terkonfirmasi valid. |
+| Total Liabilitas | - | 1.070.000.000 | +46.280.000 | 1.116.280.000 | Total kewajiban entitas menjadi Rp1,116 miliar. |
+| Modal Saham Disetor | 3100 | 750.000.000 | 0 | 750.000.000 | Struktur modal saham disetor tetap. |
+| Saldo Laba Ditahan Awal | 3200 | 146.000.000 | 0 | 146.000.000 | Saldo laba ditahan awal telah diaudit pada periode sebelumnya. |
+| Laba Bersih Berjalan | - | 234.000.000 | +57.720.000 | 291.720.000 | Kenaikan ekuitas dari kinerja laba bersih hasil audit. |
+| Total Ekuitas | - | 1.130.000.000 | +57.720.000 | 1.187.720.000 | Ekuitas pemilik meningkat menjadi Rp1,188 miliar. |
+| TOTAL LIABILITAS & EKUITAS | - | 2.200.000.000 | +104.000.000 | 2.304.000.000 | Seimbang sempurna dengan Total Aset (Selisih = Rp0). |
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 4: Kertas Kerja Master Subledger Utang Usaha dan Hasil Konfirmasi Pemasok (Schedule B-1)
+----------------------------------------------------------------------------------------------------
+
+Auditor melakukan pengujian 100% populasi buku pembantu utang usaha yang mencakup 10 rekanan pemasok utama dengan total saldo buku sebesar Rp340.000.000. Konfirmasi positif dikirimkan kepada seluruh rekanan, menghasilkan tingkat respons 80% (8 vendor merespons). Untuk 2 vendor yang tidak merespons, auditor menerapkan prosedur alternatif melalui verifikasi pengeluaran kas setelah tanggal neraca.
+
+Tabel master berikut menyajikan rincian konfirmasi, klasifikasi selisih audit, dan usulan koreksi pada masing-masing pemasok:
+
+| No | Kode | Nama Rekanan Vendor | Saldo Buku (Rp) | Respon Konfirmasi | Saldo Jawaban (Rp) | Selisih Audit (Rp) | Akar Masalah & Bukti Pemeriksaan | Tindakan Koreksi Audit | Saldo Audited (Rp) |
+| :---: | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
+| 1 | V-001 | PT Baja Perkasa Prima | 65.000.000 | Membantah | 100.000.000 | +35.000.000 | Barang tiba 29/12 (RR-7102) telah masuk stok opname fisik, tetapi faktur ditahan bagian operasional dan utang belum dibukukan. | Kredit Utang Rp35jt (PAJE-01) | 100.000.000 |
+| 2 | V-002 | CV Sinar Logam Abadi | 45.000.000 | Membantah | 70.000.000 | +25.000.000 | Barang dikapalkan 28/12 syarat FOB Shipping Point. Hak milik beralih di pelabuhan muat sebelum tutup tahun, barang baru tiba 03/01/24 (RR-7104). | Kredit Utang Rp25jt (PAJE-02) | 70.000.000 |
+| 3 | V-003 | PT Mega Industri Tools | 55.000.000 | Membantah | 37.000.000 | (18.000.000) | Barang dikirim 29/12 syarat FOB Destination, baru tiba di gudang 04/01/24 (RR-7105). Klien mencatat utang secara prematur per 30/12. | Debet Utang Rp18jt (PAJE-03) | 37.000.000 |
+| 4 | V-004 | PT Cipta Mandiri Perkasa | 50.000.000 | Membantah | 30.000.000 | (20.000.000) | Faktur INV-8890 dicatat ganda: pertama melalui voucher V-1240 (dokumen asli) dan kedua melalui voucher V-1275 (fotokopi). | Debet Utang Rp20jt (PAJE-04) | 30.000.000 |
+| 5 | V-005 | PT Rekayasa Mesin Utama | 40.000.000 | Setuju | 40.000.000 | 0 | Saldo utang terkonfirmasi cocok. Namun, uji dokumen membuktikan biaya rekondisi mesin bubut keliru dibukukan sebagai beban pemeliharaan rutin. | Reklasifikasi Beban ke PPE (PAJE-05) | 40.000.000 |
+| 6 | V-006 | CV Berkat Abadi Teknik | 30.000.000 | Surat Kembali (Palsu) | 0 | (30.000.000) | Surat konfirmasi pos kembali (Return to Sender). Transaksi voucher V-1260 tidak memiliki PO dan Berita Acara Jasa; dana ditransfer ke adik Sdr. Hendra. | Debet Utang Rp30jt (PAJE-06) | 0 |
+| 7 | V-007 | PT Dinamika Tehnik Mandiri | 25.000.000 | Membantah | 47.000.000 | +22.000.000 | Cek CHK-8812 tertanggal 26/12 telah dibukukan mengurangi utang, namun fisik cek masih ditahan di brankas kasir per 31/12 dan baru diserahkan 12/01/24. | Kredit Utang Rp22jt (PAJE-07) | 47.000.000 |
+| 8 | V-008 | PT Multi Perkasa Jaya | 0 | Membantah | 16.000.000 | +16.000.000 | Konfirmasi saldo nol membongkar omisi tagihan: faktur INV-3310 (RR-7090) tertanggal 20/12 terselip di bengkel operasional dan belum dicatat. | Kredit Utang Rp16jt (PAJE-08) | 16.000.000 |
+| 9 | V-009 | CV Prima Perkakas Utama | 18.000.000 | Non-Response | 18.000.000 | 0 | Prosedur alternatif: Penelusuran pengeluaran kas bank 15/01/2024 (cek CHK-8910) dan pemeriksaan voucher pengadaan membuktikan keabsahan utang. | Tidak Ada Koreksi (Valid) | 18.000.000 |
+| 10 | V-010 | PT Sentral Logam Nusantara | 12.000.000 | Non-Response | 12.000.000 | 0 | Prosedur alternatif: Penelusuran pengeluaran kas bank 20/01/2024 (cek CHK-8918) dan pemeriksaan voucher pengadaan membuktikan keabsahan utang. | Tidak Ada Koreksi (Valid) | 12.000.000 |
+| TOTAL | - | 10 PEMASOK | 340.000.000 | Tingkat Respons: 80% | 370.000.000 | +30.000.000 | Koreksi Bruto: Debet Rp68jt, Kredit Rp98jt menghasilkan Net Kredit Rp30jt. | Penyesuaian Neto: +Rp30jt | 370.000.000 |
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 5: Pengujian Prosedur Pencarian Liabilitas Belum Dicatat (Search for Unrecorded Liabilities)
+----------------------------------------------------------------------------------------------------
+
+Sesuai dengan standar auditing yang mengatur pengujian utang usaha (Arens dkk. Bab 18), prosedur pencarian liabilitas belum dicatat (Search for Unrecorded Liabilities atau out-of-period liability tests) dirancang secara spesifik untuk memverifikasi kelengkapan (completeness) dan pisah batas (cutoff). Prosedur ini dilaksanakan melalui integrasi tiga teknik audit independen:
+
+
+[ A. Uji Pisah Batas Laporan Penerimaan Barang (Receiving Report Cutoff) ]
+
+Auditor mengidentifikasi nomor laporan penerimaan barang fisik terakhir yang diterbitkan oleh bagian penerimaan pada tanggal 31 Desember 2023, yaitu dokumen bernomor RR-7103. Pengujian atas transaksi sebelum dan sesudah nomor pembatas tersebut mengungkapkan tiga anomali pisah batas:
+
+1. Penerimaan Barang RR-7102 (PT Baja Perkasa Prima): Diterima secara fisik di gudang pabrik pada 29 Desember 2023 senilai Rp35.000.000. Barang telah dihitung dan disertakan dalam lembar kompilasi perhitungan fisik persediaan akhir tahun. Namun, karena bagian gudang terlambat meneruskan salinan dokumen ke bagian akuntansi, utang usaha baru dibukukan pada tanggal 4 Januari 2024. Kondisi ini menimbulkan kurang saji liabilitas lancar yang nyata per 31 Desember 2023 sebesar Rp35.000.000 (dikoreksi melalui PAJE-01).
+2. Penerimaan Barang RR-7104 (CV Sinar Logam Abadi): Diterima di gudang pada tanggal 3 Januari 2024 senilai Rp25.000.000. Berdasarkan pemeriksaan surat jalan pengangkut (bill of lading), barang telah dikapalkan dari fasilitas vendor pada 28 Desember 2023 dengan klausul pengiriman Free on Board (FOB) Shipping Point. Sesuai ketentuan PSAK 14 dan prinsip hukum komersial, hak milik atas barang dan kewajiban pembayaran beralih kepada pembeli sejak barang diserahkan kepada perusahaan ekspedisi di titik pengapalan. Klien lalai membukukan transaksi ini pada tahun 2023, sehingga persediaan barang dalam perjalanan dan utang usaha mengalami kurang saji sebesar Rp25.000.000 (dikoreksi melalui PAJE-02).
+3. Penerimaan Barang RR-7105 (PT Mega Industri Tools): Barang baru tiba di gudang klien pada tanggal 4 Januari 2024 senilai Rp18.000.000 dengan klausul pengiriman FOB Destination. Pada kontrak FOB Destination, hak kepemilikan dan kewajiban hukum baru beralih saat barang tiba di tempat pembeli. Namun, staf akuntansi telah membukukan transaksi tersebut secara prematur pada 30 Desember 2023 berdasarkan tanggal faktur vendor. Pencatatan prematur ini menyebabkan utang usaha dan persediaan lebih saji per 31 Desember 2023 sebesar Rp18.000.000 (dieliminasi melalui PAJE-03).
+
+
+[ B. Penelaahan Pengeluaran Kas Setelah Tanggal Neraca (Subsequent Disbursements Testing) ]
+
+Auditor memeriksa buku pengeluaran kas dan rekening koran bank operasional untuk periode 1 Januari hingga 20 Januari 2024. Pemeriksaan terhadap lima transaksi pembayaran kas bernilai material membuktikan keterkaitan langsung dengan kewajiban tahun buku 2023:
+
+| Tanggal Bayar | No. Cek Bank Mandiri | Nama Penerima (Payee) | Nilai Bayar (Rp) | Dokumen Dasar & Tanggal Terima | Kewajiban per 31/12/23? | Evaluasi dan Kesimpulan Audit |
+| :---: | :---: | :--- | :---: | :---: | :---: | :--- |
+| 04/01/2024 | CHK-8901 | PT Baja Perkasa Prima | 35.000.000 | V-0105 / RR-7102 (29/12/23) | YA | Membuktikan pelunasan atas kewajiban yang timbul tahun 2023 namun belum dicatat pada tanggal neraca (mendukung PAJE-01). |
+| 08/01/2024 | CHK-8905 | PT Mega Industri Tools | 18.000.000 | V-1288 / RR-7105 (04/01/24) | TIDAK | Pembayaran atas barang yang baru diterima 4 Januari 2024; membuktikan bahwa pencatatan utang pada 30 Desember 2023 adalah prematur (mendukung PAJE-03). |
+| 12/01/2024 | CHK-8812 | PT Dinamika Tehnik Mandiri | 22.000.000 | V-1270 / RR-7080 (20/12/23) | YA | Cek fisik bertanggal 26/12/23 ditemukan masih tersimpan di brankas kasir per 31/12/23; membuktikan praktik held check (mendukung PAJE-07). |
+| 15/01/2024 | CHK-8910 | CV Prima Perkakas Utama | 18.000.000 | V-1235 / RR-7050 (15/12/23) | YA | Prosedur alternatif membuktikan saldo utang per 31 Desember 2023 adalah valid dan telah dilunasi secara tepat pada Januari 2024. |
+| 20/01/2024 | CHK-8918 | PT Sentral Logam Nusantara | 12.000.000 | V-1245 / RR-7085 (27/12/23) | YA | Prosedur alternatif membuktikan saldo utang per 31 Desember 2023 adalah valid dan telah diselesaikan dengan benar. |
+
+
+[ C. Pengujian Konfirmasi Pemasok Bersaldo Nol (Zero-Balance Vendor Confirmation) ]
+
+Dalam audit utang usaha, prosedur konfirmasi memiliki kekhasan tersendiri: auditor wajib mengarahkan konfirmasi tidak hanya pada akun dengan saldo tercatat besar, tetapi juga pada rekanan reguler yang menunjukkan saldo nol atau sangat kecil pada akhir tahun. Auditor mengirimkan konfirmasi saldo nol kepada PT Multi Perkasa Jaya yang di neraca klien bersaldo Rp0 meskipun memiliki volume transaksi pengadaan rutin sepanjang tahun. Rekanan membantah saldo nol tersebut dan menunjukkan bahwa perusahaan masih memiliki kewajiban jatuh tempo sebesar Rp16.000.000 atas faktur INV-3310 bertanggal 20 Desember 2023 (RR-7090). Dokumen fisik faktur ditemukan terselip di bengkel operasional dan belum diserahkan ke bagian keuangan, yang menyebabkan kurang saji utang usaha dan beban pokok penjualan (dikoreksi melalui PAJE-08).
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 6: Verifikasi Transaksi Pengeluaran Kas, Uji 3-Way Match, dan Pembongkaran Kasus Fraud (SA 240)
+----------------------------------------------------------------------------------------------------
+
+Pengujian substantif atas paket voucher pengadaan barang/jasa dirancang untuk memverifikasi keabsahan dokumen melalui prinsip pencocokan tiga arah (3-way match) antara Surat Pesanan Pembelian (Purchase Order), Laporan Penerimaan Barang (Receiving Report), dan Faktur Vendor (Vendor's Invoice). Pelaksanaan prosedur ini membongkar defisiensi pengendalian internal parah serta skema kecurangan terencana yang diatur dalam Standar Audit 240:
+
+
+[ A. Pengujian Sampel Voucher Pembayaran ]
+
+Auditor menguji sampel representatif atas lima paket voucher pengeluaran kas yang diproses pada paruh kedua bulan Desember 2023:
+
+| No. Voucher | Tanggal | Nama Vendor / Rekanan | Nilai (Rp) | Purchase Order | Receiving Report | Keaslian Faktur | Hasil 3-Way Match | Evaluasi & Status Temuan Audit |
+| :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| V-1240 | 18/12/23 | PT Cipta Mandiri Perkasa | 20.000.000 | PO-6590 (Ada) | RR-7065 (Ada) | Asli | Cocok Lengkap | Transaksi pengadaan perlengkapan pabrik sah dan valid. |
+| V-1250 | 20/12/23 | PT Rekayasa Mesin Utama | 40.000.000 | PO-6600 (Ada) | Berita Acara (Ada) | Asli | Cocok Lengkap | Rekondisi mesin bubut memenuhi kriteria kapitalisasi aset tetap, bukan beban operasional (PAJE-05). |
+| V-1260 | 22/12/23 | CV Berkat Abadi Teknik | 30.000.000 | TIDAK ADA | TIDAK ADA | Palsu / Rekayasa | Gagal Total | Kecurangan Vendor Fiktif oleh staf pengadaan Sdr. Hendra (PAJE-06). |
+| V-1270 | 26/12/23 | PT Dinamika Tehnik Mandiri | 22.000.000 | PO-6608 (Ada) | RR-7080 (Ada) | Asli | Cocok Lengkap | Pembayaran sah, namun cek CHK-8812 ditahan di brankas kasir per 31/12/23 (held check, PAJE-07). |
+| V-1275 | 26/12/23 | PT Cipta Mandiri Perkasa | 20.000.000 | PO-6590 (Copy) | RR-7065 (Copy) | Fotokopi | Duplikasi Dokumen | Pencatatan faktur ganda atas INV-8890 yang telah dibayar pada V-1240 (PAJE-04). |
+
+
+[ B. Pencatatan Faktur Ganda (Duplicate Billing Scheme) ]
+
+Pemeriksaan atas voucher V-1275 membuktikan adanya pencatatan faktur ganda senilai Rp20.000.000. Transaksi ini menggunakan lembar fotokopi dari faktur INV-8890 atas nama PT Cipta Mandiri Perkasa yang sebelumnya telah diproses dan disetujui melalui voucher V-1240 pada tanggal 18 Desember 2023. Kegagalan ini disebabkan oleh tidak adanya prosedur pembubuhan stempel fisik bertuliskan "PAID" atau "LUNAS" beserta nomor voucher pada dokumen asli saat pembayaran pertama disetujui, serta ketiadaan verifikasi otomatis dalam sistem akuntansi untuk mendeteksi nomor faktur ganda dari vendor yang sama. Akibatnya, saldo Utang Usaha dan Beban Perlengkapan Pabrik mengalami lebih saji (overstatement) sebesar Rp20.000.000 (dieliminasi melalui PAJE-04).
+
+
+[ C. Pembongkaran Kasus Fraud Vendor Fiktif Sdr. Hendra (SA 240) ]
+
+Pemeriksaan mendalam terhadap voucher pengeluaran V-1260 senilai Rp30.000.000 atas nama rekanan "CV Berkat Abadi Teknik" mengungkap skema penggelapan dana yang memenuhi indikasi kecurangan laporan keuangan dan penyalahgunaan aset sesuai SA 240:
+
+1. Kejanggalan Dokumen Pendukung: Paket voucher V-1260 sama sekali tidak dilampiri Surat Pesanan Pembelian (Purchase Order) yang diotorisasi pejabat berwenang maupun Berita Acara Penyelesaian Pekerjaan Jasa Perbaikan. Faktur tagihan dicetak mandiri menggunakan format dokumen yang tidak baku dan tanpa Nomor Pokok Wajib Pajak (NPWP) yang valid.
+2. Hasil Konfirmasi Eksternal: Surat konfirmasi audit yang dikirimkan melalui jasa pos kilat ke alamat tertera dikembalikan oleh pihak pos dengan stempel "Alamat Tidak Dikenal / Fiktif". Penelusuran fisik ke lapangan membuktikan entitas tersebut tidak beroperasi di lokasi terkait.
+3. Penelusuran Jejak Rekening Perbankan: Auditor menelusuri slip transfer pembayaran bank atas voucher V-1260 pada buku bank perusahaan. Dana tersebut ditransfer ke rekening Bank Mandiri dengan nomor 137-00-998877-1. Konfirmasi perbankan dan investigasi lanjutan membuktikan bahwa pemilik rekening penampung tersebut adalah adik kandung dari Sdr. Hendra, staf senior pada bagian pengadaan barang/jasa PT SPM.
+4. Tindakan Audit dan Pelaporan: Auditor segera menerbitkan PAJE-06 untuk mengeliminasi utang usaha fiktif dan membatalkan pembebanan biaya operasional lain sebesar Rp30.000.000. Mengingat temuan ini melibatkan unsur kesengajaan dan kolusi internal, auditor mengeskalasikan laporan khusus terkait indikasi tindak pidana kecurangan kepada Direksi dan Komite Audit PT SPM untuk diproses lebih lanjut melalui audit investigatif forensik dan tindakan hukum.
+
+
+[ D. Praktik Penahanan Cek Pembayaran di Brankas (Held Check) ]
+
+Pemeriksaan fisik brankas kasir (cash opname) yang dilakukan auditor mengungkapkan adanya lembar fisik Cek Bank Mandiri No. CHK-8812 senilai Rp22.000.000 tertanggal 26 Desember 2023 atas nama PT Dinamika Tehnik Mandiri. Buku harian kasir mencatat bahwa cek tersebut telah dibukukan mengurangi saldo kas dan melunasi utang usaha pada tanggal 26 Desember 2023. Namun, tanda terima penyerahan cek membuktikan bahwa fisik cek baru diserahkan kepada perwakilan rekanan pada tanggal 12 Januari 2024. Selama cek masih berada di bawah kendali fisik entitas, secara hukum belum terjadi pembayaran utang dan kas perusahaan belum berkurang. Praktik ini merupakan manipulasi window dressing untuk memperkecil liabilitas jangka pendek pada neraca. Auditor mengoreksi transaksi ini melalui PAJE-07 dengan menyajikan kembali saldo kas dan utang usaha naik sebesar Rp22.000.000 per 31 Desember 2023.
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 7: Rekapitulasi Lengkap Usulan Jurnal Penyesuaian Audit (PAJE-01 s.d. 08 & Tax-AJE)
+----------------------------------------------------------------------------------------------------
+
+Berdasarkan seluruh temuan pengujian substantif dan pembuktian dokumen pendukung, auditor menyusun skedul jurnal penyesuaian yang wajib dibukukan ke dalam sistem akuntansi klien:
+
+
+[ PAJE-01: Akrual Penerimaan Barang Belum Difakturkan (PT Baja Perkasa Prima) ]
+* Debet: Persediaan Bahan Baku (GL 1130) — Rp35.000.000
+* Kredit: Utang Usaha Dagang (GL 2110) — Rp35.000.000
+ Dasar & Asersi: Asersi Kelengkapan (Completeness) dan Pisah Batas (Cutoff*). Pengakuan kewajiban atas penerimaan barang fisik 29 Desember 2023 via RR-7102 yang telah masuk perhitungan fisik persediaan namun utangnya belum dicatat sesuai PSAK 14.
+
+
+[ PAJE-02: Akrual Pembelian Dalam Perjalanan FOB Shipping Point (CV Sinar Logam Abadi) ]
+* Debet: Persediaan Barang Dalam Perjalanan (GL 1135) — Rp25.000.000
+* Kredit: Utang Usaha Dagang (GL 2110) — Rp25.000.000
+ Dasar & Asersi: Asersi Kelengkapan (Completeness) dan Hak & Kewajiban (Rights and Obligations). Pengalihan kepemilikan telah terjadi saat pengapalan tanggal 28 Desember 2023 sesuai syarat FOB Shipping Point*, sehingga kewajiban wajib diakui per 31 Desember 2023.
+
+
+[ PAJE-03: Pembatalan Pencatatan Prematur FOB Destination (PT Mega Industri Tools) ]
+* Debet: Utang Usaha Dagang (GL 2110) — Rp18.000.000
+* Kredit: Persediaan Bahan Baku (GL 1130) — Rp18.000.000
+ Dasar & Asersi: Asersi Pisah Batas (Cutoff) dan Keterjadian (Occurrence). Menghilangkan pencatatan prematur atas barang yang baru diterima secara fisik pada 4 Januari 2024 (RR-7105) dengan syarat FOB Destination*.
+
+
+[ PAJE-04: Eliminasi Pencatatan Faktur Ganda INV-8890 (PT Cipta Mandiri Perkasa) ]
+* Debet: Utang Usaha Dagang (GL 2110) — Rp20.000.000
+* Kredit: Beban Perlengkapan Pabrik (GL 6115) — Rp20.000.000
+ Dasar & Asersi: Asersi Keterjadian (Occurrence) dan Keakuratan (Accuracy*). Membatalkan pencatatan duplikat melalui voucher V-1275 yang menggunakan lembar fotokopi faktur.
+
+
+[ PAJE-05: Reklasifikasi Kapitalisasi Rekondisi Mesin Bubut (PT Rekayasa Mesin Utama) ]
+* Debet: Aset Tetap Mesin dan Peralatan (GL 1210) — Rp40.000.000
+* Kredit: Beban Pemeliharaan Mesin (GL 6125) — Rp40.000.000
+ Dasar & Asersi: Asersi Klasifikasi (Classification*). Sesuai PSAK 16, pengeluaran rekondisi besar yang memperpanjang masa manfaat ekonomis 5 tahun dan meningkatkan kapasitas wajib dikapitalisasi ke nilai aset tetap dan tidak boleh dibebankan langsung.
+
+
+[ PAJE-06: Eliminasi Utang dan Beban Fiktif Terkait Fraud Sdr. Hendra (CV Berkat Abadi Teknik) ]
+* Debet: Utang Usaha Dagang (GL 2110) — Rp30.000.000
+* Kredit: Beban Operasional Lain-lain (GL 6130) — Rp30.000.000
+ Dasar & Asersi: Asersi Keterjadian (Occurrence*) dan Standar Audit SA 240. Menghapus kewajiban dan beban palsu tanpa transaksi fisik yang direkayasa oleh staf pengadaan.
+
+
+[ PAJE-07: Pembalikan Cek Pelunasan Ditahan di Brankas (PT Dinamika Tehnik Mandiri) ]
+* Debet: Kas dan Bank (GL 1110) — Rp22.000.000
+* Kredit: Utang Usaha Dagang (GL 2110) — Rp22.000.000
+ Dasar & Asersi: Asersi Pisah Batas Kas (Timing) dan Kelengkapan Liabilitas (Completeness*). Memulihkan saldo kas dan utang karena fisik cek CHK-8812 belum diserahkan kepada kreditor per 31 Desember 2023.
+
+
+[ PAJE-08: Akrual Tagihan Terselip di Bengkel Operasional (PT Multi Perkasa Jaya) ]
+* Debet: Beban Pokok Penjualan (GL 5100) — Rp16.000.000
+* Kredit: Utang Usaha Dagang (GL 2110) — Rp16.000.000
+ Dasar & Asersi: Asersi Kelengkapan (Completeness*). Mengakui utang dan beban atas faktur INV-3310 (RR-7090) bertanggal 20 Desember 2023 yang terselip dan belum tercatat.
+
+
+[ Tax-AJE: Penyesuaian Beban dan Utang Pajak Penghasilan Badan (PPh Pasal 29) ]
+* Debet: Beban Pajak Penghasilan (GL 7100) — Rp16.280.000
+* Kredit: Utang PPh Badan Pasal 29 (GL 2130) — Rp16.280.000
+ Dasar & Asersi: Asersi Penilaian (Accuracy) dan Pemadanan Beban-Pendapatan (Matching Principle*) sesuai PSAK 46 dan Undang-Undang Perpajakan. Dihitung berdasarkan tarif efektif PPh Badan 22% dikalikan kenaikan laba sebelum pajak sebesar Rp74.000.000.
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 8: Evaluasi Materialitas Agregat dan Toleransi Salah Saji (Lead Schedule A-3)
+----------------------------------------------------------------------------------------------------
+
+Evaluasi hasil audit secara keseluruhan mensyaratkan perbandingan antara total salah saji kumulatif yang ditemukan dengan tingkat materialitas yang ditetapkan pada tahap perencanaan:
+
+| Indikator Materialitas | Nilai Patokan (Rp) | Dampak Penyesuaian Audit (Rp) | Rasio Terhadap Ambang Batas | Status Evaluasi Audit |
+| :--- | :---: | :---: | :---: | :--- |
+| Planning Materiality (PM) | 15.000.000 | +74.000.000 (Dampak EBT) | 4,93 kali PM | Sangat Material & Pervasif |
+| Tolerable Misstatement Utang | 10.000.000 | +30.000.000 (Dampak AP Neto) | 3,00 kali TM | Melampaui Batas Toleransi |
+| Ambang Batas Koreksi Pajak | 3.300.000 | +16.280.000 (Tax-AJE) | 4,93 kali Batas | Wajib Disesuaikan |
+
+Dampak bersih koreksi laba sebelum pajak sebesar +Rp74.000.000 merepresentasikan 24,67% dari laba sebelum pajak yang dilaporkan klien. Sementara itu, salah saji bruto utang usaha yang mencakup total pendebetan Rp68.000.000 dan pengkreditan Rp98.000.000 menghasilkan pergeseran neto sebesar Rp30.000.000 (naik 8,82%). Karena dampak salah saji ini melampaui hampir lima kali tingkat materialitas perencanaan, salah saji tersebut dikategorikan sebagai material dan pervasif. Kondisi ini mengharuskan pembukuan seluruh jurnal penyesuaian audit tanpa pengecualian agar laporan keuangan tidak menyesatkan pengguna laporan keuangan.
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 9: Komunikasi Defisiensi Pengendalian Internal (Management Letter SA 265)
+----------------------------------------------------------------------------------------------------
+
+Sesuai dengan ketentuan Standar Audit 265 mengenai pengomunikasian defisiensi pengendalian internal kepada pihak yang bertanggung jawab atas tata kelola dan manajemen, auditor merumuskan temuan kelemahan struktural menggunakan kerangka CCER (Condition, Criteria, Cause, Effect, Recommendation):
+
+
+[ A. Ketiadaan Pembatalan Dokumen Voucher yang Telah Cair ]
+* Kondisi: Ditemukan pembayaran ganda atas faktur INV-8890 PT Cipta Mandiri senilai Rp20.000.000 melalui voucher V-1240 dan V-1275 karena dokumen asli tidak dicap lunas.
+* Kriteria: Prosedur pengendalian mewajibkan pembatalan fisik dokumen pendukung segera setelah cek ditandatangani guna mencegah penggunaan ulang.
+* Akibat: Terjadi pembayaran lebih saji dan pembengkakan saldo utang usaha serta beban perlengkapan sebesar Rp20.000.000.
+* Rekomendasi: Terapkan pembubuhan stempel fisik "PAID/LUNAS" yang memuat tanggal bayar dan nomor cek secara permanen pada seluruh paket voucher, serta aktifkan fitur validasi nomor faktur duplikat pada sistem ERP akuntansi.
+
+
+[ B. Kelemahan Otorisasi Penambahan Rekanan dan Pengawasan Pengadaan ]
+* Kondisi: Staf pengadaan (Sdr. Hendra) berhasil meloloskan voucher fiktif V-1260 senilai Rp30.000.000 tanpa pesanan pembelian dan berita acara pekerjaan.
+* Kriteria: Prinsip pemisahan tugas mewajibkan fungsi pengadaan terpisah dari verifikasi penerimaan fisik dan persetujuan pembayaran, serta mensyaratkan pendaftaran vendor baru diverifikasi secara independen.
+* Akibat: Perusahaan mengalami kerugian finansial akibat penyelewengan dana kas sebesar Rp30.000.000 yang dialirkan ke pihak ketiga terafiliasi.
+ Rekomendasi: Bentuk Komite Pengadaan independen, tetapkan Daftar Rekanan Terpilih (Approved Vendor List) yang diverifikasi secara periodik, dan berlakukan otorisasi bertingkat ganda (dual approval*) pada sistem perbankan untuk transaksi di atas Rp10.000.000.
+
+
+[ C. Praktik Penahanan Cek di Kasir (Held Check) ]
+* Kondisi: Fisik cek CHK-8812 senilai Rp22.000.000 ditahan di brankas kasir selama lebih dari dua minggu setelah dibukukan sebagai pelunasan utang.
+* Kriteria: Cek pembayaran hanya boleh dibukukan mengurangi saldo kas dan utang pada saat cek tersebut diserahkan secara sah kepada kreditor atau kuasanya.
+ Akibat: Terjadi distorsi saldo kas dan utang usaha pada tanggal neraca (window dressing*).
+ Rekomendasi: Hentikan pencatatan pengeluaran kas sebelum penyerahan fisik cek, lakukan rekonsiliasi fisik register cek secara mingguan oleh staf independen, dan beralih ke sistem transfer perbankan korporat terotomasi (corporate internet banking*).
+
+---
+
+
+----------------------------------------------------------------------------------------------------
+BAGIAN 10: Perumusan Draf Opini Auditor Independen dan Kesimpulan Akhir (SA 700 / SA 705)
+----------------------------------------------------------------------------------------------------
+
+Berdasarkan akumulasi bukti audit yang cukup dan tepat, perumusan opini auditor independen atas laporan keuangan PT Sentosa Perkakas Mandiri untuk tahun yang berakhir 31 Desember 2023 bergantung secara mutlak pada kesediaan manajemen dalam menerima dan membukukan usulan penyesuaian audit:
+
+
+[ Skenario 1: Penerbitan Opini Wajar Tanpa Modifikasian (Unmodified Opinion) ]
+Apabila manajemen PT Sentosa Perkakas Mandiri bersedia membukukan seluruh Usulan Jurnal Penyesuaian Audit (PAJE-01 hingga PAJE-08) beserta penyesuaian pajak penghasilan badan (Tax-AJE) ke dalam buku besar dan laporan keuangan, menandatangani Surat Representasi Manajemen (Management Representation Letter sesuai SA 580), dan menerima Management Letter (SA 265), maka auditor dapat menyimpulkan bahwa laporan keuangan telah menyajikan secara wajar, dalam semua hal yang material, posisi keuangan dan kinerja keuangan entitas sesuai dengan Standar Akuntansi Keuangan di Indonesia.
+
+  | "Dalam opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material, posisi keuangan PT Sentosa Perkakas Mandiri tanggal 31 Desember 2023, serta kinerja keuangan dan arus kasnya untuk tahun yang berakhir pada tanggal tersebut, sesuai dengan Standar Akuntansi Keuangan di Indonesia."
+
+
+[ Skenario 2: Kewajiban Menerbitkan Opini Tidak Wajar (Adverse Opinion) ]
+Apabila manajemen PT Sentosa Perkakas Mandiri MENOLAK untuk membukukan penyesuaian audit tersebut, auditor memiliki kewajiban profesional berdasarkan Standar Audit 705 untuk menerbitkan Opini Tidak Wajar (Adverse Opinion). Penolakan tersebut menyebabkan laporan keuangan mengandung salah saji material dan pervasif yang merusak keandalan neraca dan laporan laba rugi secara keseluruhan, di mana laba sebelum pajak mengalami distorsi sebesar 24,67% (hampir 5 kali ambang batas materialitas), liabilitas kurang saji sebesar Rp30.000.000, aset tetap kurang saji sebesar Rp40.000.000, serta adanya unsur kecurangan pengadaan yang tidak diungkapkan.
+
+  | "Dalam opini kami, karena signifikansi dari hal yang dijelaskan dalam paragraf Basis untuk Opini Tidak Wajar, laporan keuangan tidak menyajikan secara wajar posisi keuangan PT Sentosa Perkakas Mandiri tanggal 31 Desember 2023, serta kinerja keuangan dan arus kasnya untuk tahun yang berakhir pada tanggal tersebut sesuai dengan Standar Akuntansi Keuangan di Indonesia."
+
+---
+
+Disiapkan Oleh: Tim Audit Siklus Pengadaan & Pembayaran (15 Januari 2024)  
+Direviu dan Disetujui Oleh: Engagement Partner, KAP External General Auditor (20 Januari 2024)
