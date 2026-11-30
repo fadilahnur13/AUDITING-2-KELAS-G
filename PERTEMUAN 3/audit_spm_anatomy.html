@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anatomi Interaktif: Audit Comparator Rig PT SPM (Model SPM-AR16)</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card-bg: #0f172a;
+      --border: #1e293b;
+      --border-accent: #334155;
+      --text: #e2e8f0;
+      --text-muted: #64748b;
+      --cyan: #38bdf8;
+      --green: #10b981;
+      --red: #f43f5e;
+      --amber: #f59e0b;
+      --font-mono: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-mono);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* CARD HEADER & FRAME */
+    .rig-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-accent);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+      position: relative;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+    }
+
+    .title-block h1 {
+      font-size: 15px;
+      letter-spacing: 1.5px;
+      color: var(--cyan);
+      font-weight: 700;
+    }
+    .title-block p {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .risk-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--red);
+      background: rgba(244, 63, 94, 0.1);
+      border: 1px solid rgba(244, 63, 94, 0.3);
+      padding: 4px 10px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+
+    /* WORKBENCH & SVG VIEW */
+    .viewport-wrapper {
+      position: relative;
+      width: 100%;
+      background: radial-gradient(circle at 50% 50%, #111827 0%, #060911 100%);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* TELEMETRY & CONTROLS GRID */
+    .telemetry-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .telemetry-box {
+      background: #060911;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .telemetry-box h3 {
+      font-size: 10px;
+      color: var(--text-muted);
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 4px;
+    }
+
+    .readout-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+    }
+    .val-cyan { color: var(--cyan); font-weight: 700; }
+    .val-green { color: var(--green); font-weight: 700; }
+    .val-amber { color: var(--amber); font-weight: 700; }
+    .val-red { color: var(--red); font-weight: 700; }
+
+    /* INTERACTIVE PAJE CONTROLS */
+    .controls-panel {
+      background: var(--card-bg);
+      border: 1px solid var(--border-accent);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .controls-panel h2 {
+      font-size: 13px;
+      color: var(--cyan);
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .paje-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 10px;
+    }
+
+    .paje-btn {
+      background: #111827;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 10px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .paje-btn:hover {
+      border-color: var(--cyan);
+      background: #1e293b;
+    }
+
+    .paje-btn.active {
+      border-color: var(--green);
+      background: rgba(16, 185, 129, 0.1);
+    }
+
+    .paje-btn.active .btn-status {
+      color: var(--green);
+    }
+
+    .btn-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+    }
+    .btn-status {
+      font-size: 9.5px;
+      color: var(--text-muted);
+    }
+    .btn-desc {
+      font-size: 10px;
+      color: var(--text-muted);
+      line-height: 1.3;
+    }
+
+    .btn-reset {
+      font-size: 10.5px;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 4px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .btn-reset:hover {
+      color: var(--text);
+      border-color: var(--text);
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- ENGINEERING RIG CARD -->
+  <div class="rig-card">
+    <div class="card-header">
+      <div class="title-block">
+        <h1>FIG 16-1 // HYDRO-MECHANICAL AUDIT COMPARATOR RIG</h1>
+        <p>SPEC: PT SENTOSA PERKAKAS MANDIRI | ARENS CH. 16: SUBSTANTIVE AR TESTS</p>
+      </div>
+      <div class="risk-badge">CR: HIGH | PDR: LOW</div>
+    </div>
+
+    <!-- VIEWPORT ISOMETRIK -->
+    <div class="viewport-wrapper">
+      <svg id="rigSvg" viewBox="0 0 900 540" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="chassisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1e293b"/>
+            <stop offset="50%" stop-color="#0f172a"/>
+            <stop offset="100%" stop-color="#020617"/>
+          </linearGradient>
+          <linearGradient id="pistonMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#334155"/>
+            <stop offset="30%" stop-color="#64748b"/>
+            <stop offset="70%" stop-color="#475569"/>
+            <stop offset="100%" stop-color="#1e293b"/>
+          </linearGradient>
+          <linearGradient id="glassChamber" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3"/>
+            <stop offset="60%" stop-color="#0284c7" stop-opacity="0.15"/>
+            <stop offset="100%" stop-color="#0369a1" stop-opacity="0.5"/>
+          </linearGradient>
+          <linearGradient id="fluidGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#059669"/>
+            <stop offset="50%" stop-color="#10b981"/>
+            <stop offset="100%" stop-color="#047857"/>
+          </linearGradient>
+        </defs>
+
+        <!-- ISOMETRIC RIG TRANSLATION -->
+        <g transform="translate(450, 360)">
+          <!-- BASEPLATE (TIER 1) -->
+          <path d="M 0,95 L 300,-75 L 0,-245 L -300,-75 Z" fill="#0b1120" stroke="#1e293b" stroke-width="2"/>
+          <path d="M 0,108 L 300,-62 L 300,-75 L 0,95 Z" fill="#020617"/>
+          <path d="M 0,108 L -300,-62 L -300,-75 L 0,95 Z" fill="#0f172a"/>
+
+          <!-- MISTAR LINEAR VERNIER (DETAIL TIE-IN) -->
+          <path d="M -210,-48 L -70,32" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="-160" y="8" fill="#38bdf8" font-size="7.5" font-family="monospace" transform="rotate(30 -160,8)">AGED TB TIE-IN: OK (GL 1120)</text>
+
+          <!-- TIANG GANTRY VERTIKAL (TIER 2) -->
+          <g transform="translate(-160, -100)">
+            <rect x="-8" y="-170" width="16" height="170" fill="url(#pistonMetal)" stroke="#1e293b"/>
+            <rect x="-10" y="-130" width="20" height="10" rx="2" fill="#64748b"/>
+          </g>
+          <g transform="translate(160, -100)">
+            <rect x="-8" y="-170" width="16" height="170" fill="url(#pistonMetal)" stroke="#1e293b"/>
+            <rect x="-10" y="-130" width="20" height="10" rx="2" fill="#64748b"/>
+          </g>
+          <path d="M -168,-270 L 168,-270 L 168,-252 L -168,-252 Z" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+
+          <!-- RUANG ASSAY HIDROSTATIK UTAMA (TIER 5: PIUTANG USAHA) -->
+          <g transform="translate(0, -60)">
+            <ellipse cx="0" cy="35" rx="70" ry="35" fill="#1e293b" stroke="#475569" stroke-width="1.8"/>
+
+            <!-- FLUIDA DINAMIS (DIKENDALIKAN JS: TINGGI & RADIUS Y) -->
+            <path id="fluidBody" d="M -55,10 C -55,26 55,26 55,10 L 55,-100 C 55,-82 -55,-82 -55,-100 Z" fill="url(#fluidGrad)" opacity="0.85"/>
+            <ellipse id="fluidSurface" cx="0" cy="-100" rx="55" ry="22" fill="#34d399"/>
+
+            <!-- TABUNG KACA BOROSILIKAT -->
+            <path d="M -65,25 L -65,-160 C -65,-182 65,-182 65,-160 L 65,25 C 65,47 -65,47 -65,25 Z" fill="url(#glassChamber)" stroke="#38bdf8" stroke-width="1.6"/>
+            <ellipse cx="0" cy="-160" rx="65" ry="26" fill="none" stroke="#38bdf8" stroke-width="1.4"/>
+
+            <!-- ETCHED GRADUATIONS -->
+            <line x1="63" y1="-140" x2="50" y2="-140" stroke="#f8fafc" stroke-width="1.5"/>
+            <text x="72" y="-137" fill="#f8fafc" font-size="8" font-family="monospace">480M UNAUDITED</text>
+            <line id="liveAuditedLine" x1="63" y1="-100" x2="48" y2="-100" stroke="#34d399" stroke-width="2"/>
+            <text id="liveAuditedTxt" x="72" y="-97" fill="#34d399" font-size="8.5" font-weight="700" font-family="monospace">417M AUDITED</text>
+
+            <!-- PISTON TEKANAN CADANGAN (ALLOWANCE PLUNGER & SPRING) -->
+            <g id="plungerAssembly" transform="translate(0, -160)">
+              <path d="M -48,-8 L 48,-8 L 48,-35 L -48,-35 Z" fill="url(#pistonMetal)" stroke="#0f172a" stroke-width="1.4"/>
+              <rect x="-8" y="-90" width="16" height="55" fill="#94a3b8" stroke="#334155"/>
+              <!-- Pegas ASTM A228 -->
+              <path id="springCoil" d="M -15,-35 Q 0,-42 15,-40 Q 0,-50 -15,-47 Q 0,-57 15,-55 Q 0,-65 -15,-62 Q 0,-72 15,-70" fill="none" stroke="#f1f5f9" stroke-width="2.8" stroke-linecap="round"/>
+              <text x="-80" y="-55" fill="#cbd5e1" font-size="7.5" font-family="monospace">ALLOWANCE</text>
+              <text id="allowanceReadout" x="-80" y="-45" fill="#f59e0b" font-size="8" font-weight="700" font-family="monospace">Rp 44.0M</text>
+            </g>
+          </g>
+
+          <!-- CUTOFF CHRONOMETER SHUTTER (KIRI) -->
+          <g transform="translate(-175, -20)">
+            <rect x="-35" y="-55" width="70" height="48" rx="4" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+            <circle cx="0" cy="-32" r="16" fill="#0f172a" stroke="#64748b"/>
+            <line id="cutoffHand" x1="0" y1="-32" x2="8" y2="-40" stroke="#f43f5e" stroke-width="2" stroke-linecap="round"/>
+            <text x="0" y="-4" fill="#f43f5e" font-size="7.5" font-weight="700" font-family="monospace" text-anchor="middle">CUTOFF</text>
+            <text id="cutoffStatus" x="0" y="7" fill="#94a3b8" font-size="6.5" font-family="monospace" text-anchor="middle">BL-4506 TRAPPED</text>
+          </g>
+
+          <!-- AKUSTIK KONFIRMASI POSITIF (KANAN) -->
+          <g transform="translate(175, -20)">
+            <rect x="-35" y="-55" width="70" height="48" rx="4" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+            <circle cx="0" cy="-32" r="16" fill="#0f172a" stroke="#10b981"/>
+            <path d="M -10,-32 Q 0,-40 10,-32 Q 0,-24 -10,-32" fill="none" stroke="#10b981" stroke-width="1.8"/>
+            <text x="0" y="-4" fill="#10b981" font-size="7.5" font-weight="700" font-family="monospace" text-anchor="middle">CONFIRM 100%</text>
+            <text x="0" y="7" fill="#94a3b8" font-size="6.5" font-family="monospace" text-anchor="middle">RESP: 80% + 2 ALT</text>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <!-- TELEMETRY READOUTS -->
+    <div class="telemetry-row">
+      <div class="telemetry-box">
+        <h3>Live Domain Telemetry // Neraca SPM</h3>
+        <div class="readout-line">
+          <span>PIUTANG BRUTO (GL 1120):</span>
+          <span id="telGross" class="val-cyan">Rp 417.000.000</span>
+        </div>
+        <div class="readout-line">
+          <span>PENYISIHAN (GL 1121):</span>
+          <span id="telAllow" class="val-amber">Rp 44.000.000</span>
+        </div>
+        <div class="readout-line">
+          <span>NILAI REALISASI BERSIH (NRV):</span>
+          <span id="telNrv" class="val-green">Rp 373.000.000</span>
+        </div>
+      </div>
+
+      <div class="telemetry-box">
+        <h3>Audit Risk & Materiality Bounds</h3>
+        <div class="readout-line">
+          <span>DISTORSI LABA (EBT):</span>
+          <span id="telEbt" class="val-red">-Rp 38.000.000</span>
+        </div>
+        <div class="readout-line">
+          <span>PLANNING MATERIALITY (PM):</span>
+          <span class="val-cyan">Rp 15.000.000</span>
+        </div>
+        <div class="readout-line">
+          <span>STATUS OPINI AUDITOR:</span>
+          <span id="telOpini" class="val-green">WTP (IF POSTED)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE CONTROLS: 8 PAJE SWITCHES -->
+  <div class="controls-panel">
+    <h2>
+      <span>SIMULASI USULAN JURNAL PENYESUAIAN (PAJE 01 - 08)</span>
+      <button class="btn-reset" onclick="resetAll()">RESET KE UNAUDITED</button>
+    </h2>
+
+    <div class="paje-grid">
+      <!-- PAJE 01 -->
+      <button class="paje-btn active" id="btn-paje1" onclick="togglePaje(1)">
+        <div class="btn-header">
+          <span>PAJE-01: Akrual BL-4503</span>
+          <span class="btn-status" id="st-paje1">POSTED</span>
+        </div>
+        <div class="btn-desc">+Rp60M AR & Penjualan (Kelengkapan/Completeness)</div>
+      </button>
+
+      <!-- PAJE 02 -->
+      <button class="paje-btn active" id="btn-paje2" onclick="togglePaje(2)">
+        <div class="btn-header">
+          <span>PAJE-02: Koreksi SI-9103</span>
+          <span class="btn-status" id="st-paje2">POSTED</span>
+        </div>
+        <div class="btn-desc">-Rp5M Overbilled 20 unit Cipta Graha (Keakuratan/Accuracy)</div>
+      </button>
+
+      <!-- PAJE 03 -->
+      <button class="paje-btn active" id="btn-paje3" onclick="togglePaje(3)">
+        <div class="btn-header">
+          <span>PAJE-03: Duplikat SI-9104</span>
+          <span class="btn-status" id="st-paje3">POSTED</span>
+        </div>
+        <div class="btn-desc">-Rp60M Faktur ganda Utama Teknik (Keberadaan/Existence)</div>
+      </button>
+
+      <!-- PAJE 04 -->
+      <button class="paje-btn active" id="btn-paje4" onclick="togglePaje(4)">
+        <div class="btn-header">
+          <span>PAJE-04: Pisah Batas BL-4506</span>
+          <span class="btn-status" id="st-paje4">POSTED</span>
+        </div>
+        <div class="btn-desc">-Rp45M Penjualan prematur Mitra Abadi (Pisah Batas/Cutoff)</div>
+      </button>
+
+      <!-- PAJE 05 -->
+      <button class="paje-btn active" id="btn-paje5" onclick="togglePaje(5)">
+        <div class="btn-header">
+          <span>PAJE-05: Lapping Cek CHK-415</span>
+          <span class="btn-status" id="st-paje5">POSTED</span>
+        </div>
+        <div class="btn-desc">-Rp35M Reklasifikasi ke Piutang Pegawai (Klasifikasi)</div>
+      </button>
+
+      <!-- PAJE 06 -->
+      <button class="paje-btn active" id="btn-paje6" onclick="togglePaje(6)">
+        <div class="btn-header">
+          <span>PAJE-06: Batal Retur CM-042</span>
+          <span class="btn-status" id="st-paje6">POSTED</span>
+        </div>
+        <div class="btn-desc">+Rp18M Batal retur fiktif Bangun Jaya (Keterjadian)</div>
+      </button>
+
+      <!-- PAJE 07 -->
+      <button class="paje-btn active" id="btn-paje7" onclick="togglePaje(7)">
+        <div class="btn-header">
+          <span>PAJE-07: Batalkan WO-019</span>
+          <span class="btn-status" id="st-paje7">POSTED</span>
+        </div>
+        <div class="btn-desc">+Rp22M Balik hapus piutang Delta Niaga (Nilai Realisasi)</div>
+      </button>
+
+      <!-- PAJE 08 -->
+      <button class="paje-btn active" id="btn-paje8" onclick="togglePaje(8)">
+        <div class="btn-header">
+          <span>PAJE-08: Beban Cadangan</span>
+          <span class="btn-status" id="st-paje8">POSTED</span>
+        </div>
+        <div class="btn-desc">+Rp6M Tambah beban penyisihan tahun berjalan (Cadangan)</div>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // MODEL DOMAIN MATEMATIS AUDIT PT SPM
+  const BASE_GROSS = 480000000;
+  const BASE_ALLOW = 16000000;
+  const PM = 15000000;
+
+  // STATUS 8 PAJE (DEFAULT: AUDITED STATE / ALL ACTIVE)
+  const pajeState = {
+    1: true,  // +60M Gross AR, +60M EBT
+    2: true,  // -5M Gross AR,  -5M EBT
+    3: true,  // -60M Gross AR, -60M EBT
+    4: true,  // -45M Gross AR, -45M EBT
+    5: true,  // -35M Gross AR,   0 EBT
+    6: true,  //    0 Gross AR, +18M EBT
+    7: true,  // +22M Gross AR, +22M Allow, 0 EBT
+    8: true   //    0 Gross AR,  +6M Allow, -6M EBT
+  };
+
+  function formatRp(val) {
+    const sign = val < 0 ? '-' : '';
+    const abs = Math.abs(val);
+    return sign + 'Rp ' + abs.toLocaleString('id-ID');
+  }
+
+  function updateSystem() {
+    let gross = BASE_GROSS;
+    let allow = BASE_ALLOW;
+    let ebtDiff = 0;
+
+    if (pajeState[1]) { gross += 60000000; ebtDiff += 60000000; }
+    if (pajeState[2]) { gross -= 5000000;  ebtDiff -= 5000000;  }
+    if (pajeState[3]) { gross -= 60000000; ebtDiff -= 60000000; }
+    if (pajeState[4]) { gross -= 45000000; ebtDiff -= 45000000; }
+    if (pajeState[5]) { gross -= 35000000; }
+    if (pajeState[6]) { ebtDiff += 18000000; }
+    if (pajeState[7]) { gross += 22000000; allow += 22000000; }
+    if (pajeState[8]) { allow += 6000000;  ebtDiff -= 6000000;  }
+
+    const nrv = gross - allow;
+
+    // UPDATE TELEMETRI TEXT
+    document.getElementById('telGross').textContent = formatRp(gross);
+    document.getElementById('telAllow').textContent = formatRp(allow);
+    document.getElementById('telNrv').textContent = formatRp(nrv);
+    document.getElementById('telEbt').textContent = formatRp(ebtDiff);
+    document.getElementById('allowanceReadout').textContent = 'Rp ' + (allow / 1000000).toFixed(1) + 'M';
+
+    // OPINI EVALUATION
+    const telOpini = document.getElementById('telOpini');
+    const allPosted = Object.values(pajeState).every(v => v);
+    if (allPosted) {
+      telOpini.textContent = "WTP / UNMODIFIED";
+      telOpini.className = "val-green";
+    } else {
+      if (Math.abs(ebtDiff) > PM) {
+        telOpini.textContent = "MODIFIKASIAN / ADVERSE";
+        telOpini.className = "val-red";
+      } else {
+        telOpini.textContent = "QUALIFIED (WAJAR DG PENGECUALIAN)";
+        telOpini.className = "val-amber";
+      }
+    }
+
+    // UPDATE ISOMETRIC SVG FLUID KINETICS
+    // Mapping: Rp 350M s.d. Rp 550M -> Y level -60 s.d. -140
+    const norm = (gross - 350000000) / 200000000; // 0..1
+    const fluidY = -70 - (norm * 70); // Y koordinat permukaan
+
+    const fluidBody = document.getElementById('fluidBody');
+    const fluidSurface = document.getElementById('fluidSurface');
+    const liveAuditedLine = document.getElementById('liveAuditedLine');
+    const liveAuditedTxt = document.getElementById('liveAuditedTxt');
+
+    fluidBody.setAttribute('d', `M -55,10 C -55,26 55,26 55,10 L 55,${fluidY} C 55,${fluidY+18} -55,${fluidY+18} -55,${fluidY} Z`);
+    fluidSurface.setAttribute('cy', fluidY);
+    liveAuditedLine.setAttribute('y1', fluidY);
+    liveAuditedLine.setAttribute('y2', fluidY);
+    liveAuditedTxt.setAttribute('y', fluidY + 3);
+    liveAuditedTxt.textContent = (gross / 1000000).toFixed(0) + 'M POSITION';
+
+    // UPDATE CUTOFF CHRONOMETER
+    const cutoffHand = document.getElementById('cutoffHand');
+    const cutoffStatus = document.getElementById('cutoffStatus');
+    if (pajeState[4]) {
+      cutoffHand.setAttribute('x2', '8');
+      cutoffHand.setAttribute('y2', '-40');
+      cutoffStatus.textContent = 'BL-4506 TRAPPED';
+      cutoffStatus.setAttribute('fill', '#f43f5e');
+    } else {
+      cutoffHand.setAttribute('x2', '-8');
+      cutoffHand.setAttribute('y2', '-32');
+      cutoffStatus.textContent = 'CUTOFF VIOLATED';
+      cutoffStatus.setAttribute('fill', '#f59e0b');
+    }
+
+    // UPDATE ALLOWANCE SPRING COMPRESSION
+    const plunger = document.getElementById('plungerAssembly');
+    // Plunger bergerak turun saat cadangan membesar
+    const plungerOffset = -160 + ((allow - 16000000) / 28000000) * 15;
+    plunger.setAttribute('transform', `translate(0, ${plungerOffset})`);
+  }
+
+  function togglePaje(num) {
+    pajeState[num] = !pajeState[num];
+    const btn = document.getElementById(`btn-paje${num}`);
+    const st = document.getElementById(`st-paje${num}`);
+    if (pajeState[num]) {
+      btn.classList.add('active');
+      st.textContent = 'POSTED';
+    } else {
+      btn.classList.remove('active');
+      st.textContent = 'UNPOSTED';
+    }
+    updateSystem();
+  }
+
+  function resetAll() {
+    for (let i = 1; i <= 8; i++) {
+      pajeState[i] = false;
+      const btn = document.getElementById(`btn-paje${i}`);
+      const st = document.getElementById(`st-paje${i}`);
+      btn.classList.remove('active');
+      st.textContent = 'UNPOSTED';
+    }
+    updateSystem();
+  }
+
+  // Inisialisasi awal
+  updateSystem();
+</script>
+</body>
+</html>
